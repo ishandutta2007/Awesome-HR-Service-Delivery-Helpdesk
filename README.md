@@ -67,75 +67,75 @@ The global **HR Service Delivery (HRSD) platform market** is estimated at **~$23
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   ⚡ Fair-code self-hosted workflow automation platform used to build Siit-style Slack and Microsoft Teams HR intake bots wired to Zammad, Frappe HR, and DocuSeal.
 
-- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub_Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   🤖 Open-source LLM app and AI agent platform (Leena AI alternative) enabling HR teams to build RAG-powered Slack/Teams policy assistants over employee handbooks with API escalation to helpdesks.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   📈 Open-source BI and analytics platform for building HR service delivery dashboards tracking ticket deflection rates, SLA resolution times, and employee inquiry trends.
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   📚 BSL-1.1 fast, modern team knowledge base and HR policy portal featuring SSO/OIDC authentication, granular collection permissions, and Slack search integration.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   🗂️ GPL-3.0 open-source document management and OCR platform (PeopleDoc alternative) organizing digital employee files, signed contracts, tax forms, and automated retention tags.
 
-- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot (`chatwoot/chatwoot`)](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   💬 MIT-licensed open-source omnichannel support platform featuring live chat, bi-directional Slack sync, WhatsApp/email intake, private internal notes, and AI-assisted HR agent replies.
 
-- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   📖 MIT-licensed self-hosted employee handbook and SOP wiki organizing HR policies into structured Books, Chapters, and Pages with RBAC and audit logs.
 
-- **[Onyx / Danswer (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+- **[Onyx / Danswer (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub_Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   🔍 MIT-licensed open-source enterprise AI search and workplace assistant connecting Slack, Google Drive, Confluence, Notion, and HR wikis with document-level RBAC permissions.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   ✍️ AGPL-3.0 open-source document signing and form builder allowing HR teams to distribute offer letters, policy acknowledgments, and employee change forms for legally binding e-signatures.
 
-- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad (`zammad/zammad`)](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   🎫 AGPL-3.0 modern open-source helpdesk and case management system built with Ruby on Rails and Vue featuring strict role-based queue isolation (separating confidential HR cases from IT), SSO, and SLA timers.
 
-- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   🏢 GPL-2.0 comprehensive open-source Enterprise Service Management (ESM) and asset platform supporting multi-entity HR and IT ticket queues, approval workflows, and employee service catalogs.
 
-- **[FreeScout (`freescout-help-desk/freescout`)](https://github.com/freescout-help-desk/freescout)** [![GitHub stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
+- **[FreeScout (`freescout-help-desk/freescout`)](https://github.com/freescout-help-desk/freescout)** [![GitHub_Stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
   📬 AGPL-3.0 lightweight, self-hosted PHP/Laravel shared inbox and helpdesk (Zendesk alternative) with modules for confidential HR mailboxes, SLAs, knowledge base, and Slack/Teams alerts.
 
-- **[osTicket (`osTicket/osTicket`)](https://github.com/osTicket/osTicket)** [![GitHub stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
+- **[osTicket (`osTicket/osTicket`)](https://github.com/osTicket/osTicket)** [![GitHub_Stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
   🧾 GPL-2.0 battle-tested open-source ticketing system routing employee web forms and emails into isolated HR departments (Payroll, Benefits, Relations) with custom forms and SLAs.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   👥 AGPL-3.0 open-source HRIS pairing core leave, attendance, and payroll data directly with Frappe Helpdesk employee cases.
 
-- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   🛡️ MIT-licensed data protection and anonymization SDK for automatically redacting sensitive employee PII/PHI in HR support transcripts and AI assistant logs.
 
-- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+- **[Frappe Helpdesk (`frappe/helpdesk`)](https://github.com/frappe/helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
   🎧 AGPL-3.0 clean, modern open-source ticketing and employee support portal built on Frappe Framework integrating natively with Frappe HR employee profiles, leave balances, and payroll records.
 
-- **[Peppermint (`Peppermint-Lab/peppermint`)](https://github.com/Peppermint-Lab/peppermint)** [![GitHub stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
+- **[Peppermint (`Peppermint-Lab/peppermint`)](https://github.com/Peppermint-Lab/peppermint)** [![GitHub_Stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
   🌿 MIT-licensed lightweight open-source ticket management platform built with TypeScript, Prisma, and PostgreSQL featuring SSO/OIDC and clean internal support queues.
 
-- **[Tiledesk (`Tiledesk/tiledesk-server`)](https://github.com/Tiledesk/tiledesk-server)** [![GitHub stars](https://img.shields.io/github/stars/Tiledesk/tiledesk-server?style=social&color=white)](https://github.com/Tiledesk/tiledesk-server/stargazers)  
+- **[Tiledesk (`Tiledesk/tiledesk-server`)](https://github.com/Tiledesk/tiledesk-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Tiledesk/tiledesk-server?style=social&color=white)](https://github.com/Tiledesk/tiledesk-server/stargazers)  
   🤖 AGPL-3.0 open-source conversational ticketing and visual chatbot builder deflecting repetitive employee HR questions before escalating seamlessly to live HR specialists.
 
-- **[Corteza Service Cloud (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
+- **[Corteza Service Cloud (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub_Stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
   🧩 Apache-2.0 metadata-driven low-code platform for building custom HR case management portals, employee lifecycle journeys, and automated SLA escalation rules.
 
-- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   📄 MIT-licensed expert system for guided employee interviews generating verification-of-employment letters, visa/relocation packets, and HR agreements.
 
-- **[UVdesk (`uvdesk/community-skeleton`)](https://github.com/uvdesk/community-skeleton)** [![GitHub stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
+- **[UVdesk (`uvdesk/community-skeleton`)](https://github.com/uvdesk/community-skeleton)** [![GitHub_Stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
   🛠️ MIT-licensed PHP/Symfony open-source helpdesk with multi-channel email ticketing, custom workflows, and isolated HR support queues.
 
-- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   🧑‍💼 LGPL-3.0 self-hosted Django HRMS with integrated employee onboarding checklists, helpdesk tickets, and document management.
 
-- **[Znuny (`znuny/Znuny`)](https://github.com/znuny/Znuny)** [![GitHub stars](https://img.shields.io/github/stars/znuny/Znuny?style=social&color=white)](https://github.com/znuny/Znuny/stargazers)  
+- **[Znuny (`znuny/Znuny`)](https://github.com/znuny/Znuny)** [![GitHub_Stars](https://img.shields.io/github/stars/znuny/Znuny?style=social&color=white)](https://github.com/znuny/Znuny/stargazers)  
   🔐 GPL-3.0 community-maintained continuation of OTRS delivering enterprise-grade HR/IT service desk ticketing, process management workflows, and fine-grained ACL security.
 
 ## ⭐ Star History
